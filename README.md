@@ -28,7 +28,7 @@
 | :--: | :---: | :--: |
 | PCB  | JLCPCB.com | **~$9.78 USD** |
 
-<img src="D:\!Documents\KiCad\rpi_zero_keychain\images\order.png" alt="order" style="zoom:75%;" />
+<img src="images/order.png" alt="order" style="zoom:75%;" />
 
 
 
